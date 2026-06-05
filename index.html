@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noir & Gold — Fine Dining</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Noir &amp; Gold</div>
+  <div class="nav-links">
+    <a href="#experience">Experience</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reserve">Reserve</a>
+  </div>
+  <button class="nav-reserve" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Est. 1994 &nbsp;·&nbsp; Paris &nbsp;·&nbsp; Tokyo &nbsp;·&nbsp; New York</p>
+    <h1 class="hero-title">Where Flavour<br><em>Becomes Art</em></h1>
+    <p class="hero-subtitle">An evening of unrivalled culinary theatre</p>
+    <div class="hero-cta">
+      <button onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Book Your Evening</button>
+      <span class="hero-cta-or">or</span>
+      <span class="hero-cta-link" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore the menu</span>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="scroll-line"></div></div>
+</section>
+
+<!-- DIVIDER -->
+<div class="gold-divider"><span></span><i>✦</i><span></span></div>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="exp-grid">
+    <div class="exp-image">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80" alt="Chef at work">
+    </div>
+    <div class="exp-text">
+      <p class="sec-label">Our Philosophy</p>
+      <h2 class="sec-heading">A Symphony<br>of the <em>Senses</em></h2>
+      <p>Each dish is a meditation — a dialogue between season, technique, and emotion. Our brigade of master chefs sources ingredients from a curated family of artisan producers across three continents, honouring provenance without compromise.</p>
+      <div class="exp-stat">
+        <div class="stat"><span>3</span><span>Michelin Stars</span></div>
+        <div class="stat"><span>18</span><span>Course Tasting</span></div>
+        <div class="stat"><span>1200+</span><span>Wine Labels</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="gold-divider"><span></span><i>✦</i><span></span></div>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <p class="sec-label">Seasonal Menu</p>
+  <h2 class="sec-heading">Tonight's<br><em>Selections</em></h2>
+  <div class="menu-tabs">
+    <button class="menu-tab active" onclick="switchTab(this,'amuse')">Amuse-Bouche</button>
+    <button class="menu-tab" onclick="switchTab(this,'entree')">Entrée</button>
+    <button class="menu-tab" onclick="switchTab(this,'main')">Main Course</button>
+    <button class="menu-tab" onclick="switchTab(this,'dessert')">Dessert</button>
+  </div>
+  <div class="menu-grid" id="menu-items"></div>
+</section>
+
+<!-- DIVIDER -->
+<div class="gold-divider"><span></span><i>✦</i><span></span></div>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-header">
+    <p class="sec-label">The Atmosphere</p>
+    <h2 class="sec-heading">Inside <em>Noir &amp; Gold</em></h2>
+  </div>
+  <div class="gallery-scroll">
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=80" alt="Dining room">
+      <div class="gallery-card-label">The Grand Salon</div>
+    </div>
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Signature dish">
+      <div class="gallery-card-label">Signature Plate</div>
+    </div>
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80" alt="Chef table">
+      <div class="gallery-card-label">Chef's Table</div>
+    </div>
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine cellar">
+      <div class="gallery-card-label">The Wine Cellar</div>
+    </div>
+    <div class="gallery-card">
+      <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=600&q=80" alt="Private dining">
+      <div class="gallery-card-label">Private Dining</div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="gold-divider"><span></span><i>✦</i><span></span></div>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reserve">
+  <span class="sec-label">Join Us</span>
+  <h2 class="sec-heading" style="margin-top:.5rem">Reserve Your Table</h2>
+  <p class="res-subtitle">We welcome a limited number of guests each evening to ensure<br>an experience of absolute distinction and intimacy.</p>
+  <div class="res-form">
+    <div class="res-row">
+      <input class="res-input" type="text" placeholder="First Name">
+      <input class="res-input" type="text" placeholder="Last Name">
+    </div>
+    <input class="res-input" type="email" placeholder="Email Address">
+    <div class="res-row">
+      <input class="res-input" type="date">
+      <input class="res-input" type="number" placeholder="Guests (max 8)" min="1" max="8">
+    </div>
+    <select class="res-input">
+      <option value="" disabled selected>Seating Preference</option>
+      <option>Grand Salon — Main Dining</option>
+      <option>Chef's Table — Kitchen View</option>
+      <option>Cellar Room — Private</option>
+      <option>Garden Terrace — Seasonal</option>
+    </select>
+    <textarea class="res-input" rows="3" placeholder="Special requests, dietary requirements, or occasion..."></textarea>
+    <button class="res-submit">Request Reservation</button>
+  </div>
+  <p class="res-note">Reservations confirmed within 2 hours &nbsp;·&nbsp; Dress code: Smart elegance</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Noir &amp; Gold</div>
+  <p class="footer-copy">© 2026 Noir &amp; Gold. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Press</a>
+    <a href="#">Gift Cards</a>
+    <a href="#">Careers</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
